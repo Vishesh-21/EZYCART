@@ -8,6 +8,7 @@ import { CartPage } from "../pages/cart-page/cart-page";
 import { LoginPage } from "../pages/login-page/login-page";
 import { PlaceOrderPage } from "../pages/place-order-page/place-order-page";
 import { OrderPage } from "../pages/order-page/order-page";
+import { ProfilePage } from "../pages/profile-page/profile-page";
 
 export const AppRoutes = () => {
   return (
@@ -20,6 +21,7 @@ export const AppRoutes = () => {
       <Route path="/cart" element={<CartPage />} />
       <Route path="/login" element={<LoginPage />} />
       <Route path="/place-order" element={<PlaceOrderPage />} />
+      <Route path="/profile" element={<ProfilePage />} />
       <Route path="/orders" element={<OrderPage />} />
     </Routes>
   );
