@@ -1,10 +1,10 @@
-import { Button } from "./components/ui/button";
+import { Container } from "./components/container";
+import { AppRoutes } from "./routes/routes";
 
 export const App = () => {
   return (
-    <>
-      <div className="">This is my app component.</div>
-      <Button>Hello world</Button>
-    </>
+    <Container>
+      <AppRoutes />
+    </Container>
   );
 };
