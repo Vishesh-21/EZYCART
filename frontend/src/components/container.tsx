@@ -8,7 +8,7 @@ export const Container = ({
   children: React.ReactNode;
 }) => {
   return (
-    <div className={cn("mx-auto max-w-7xl px-2 lg:px-6", className)}>
+    <div className={cn("mx-auto max-w-7xl md:px-4 px-2", className)}>
       {children}
     </div>
   );

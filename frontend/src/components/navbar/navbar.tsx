@@ -24,12 +24,8 @@ export const Navbar = () => {
   const [hovered, setHovered] = useState<string | null>(null);
   const [open, setOpen] = useState<boolean>(false);
 
-  const toggleMenu = () => {
-    setOpen(!open);
-  };
-
   return (
-    <div className="py-4 flex justify-between items-center">
+    <div className="py-4 px-4 flex justify-between items-center sticky top-0 z-50 backdrop-blur-sm">
       {/* Logo */}
       <Link to="/">
         <img

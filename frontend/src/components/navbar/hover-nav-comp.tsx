@@ -43,7 +43,7 @@ export const HoverLinks = () => {
         <User className="w-5 h-5" />
       </HoverCardTrigger>
 
-      <HoverCardContent className="mr-5 mt-4 bg-transparent">
+      <HoverCardContent className="mr-5 mt-4 bg-background">
         <div className="flex flex-col gap-2">
           {hoverLinks.map((link) => (
             <Link
